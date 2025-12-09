@@ -36,7 +36,7 @@ export const Header: React.FC = () => {
             {COMPANY_NAME}
           </span>
           <span className="text-xs font-semibold text-brand-orange tracking-widest uppercase">
-            Trusted. Local. Quality.
+            Trusted. Local. Quality. Craftsmanship.
           </span>
         </a>
 
