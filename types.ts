@@ -11,7 +11,7 @@ export interface PortfolioItem {
   id: string;
   title: string;
   category: 'Bathroom' | 'Kitchen' | 'Exterior' | 'General';
-  imageUrl: string;
+  image: string;
 }
 
 export interface StatItem {
@@ -24,4 +24,12 @@ export interface WhyChooseItem {
   id: string;
   title: string;
   description: string;
+}
+
+export interface TestimonialItem {
+  id: string;
+  quote: string;
+  author: string;
+  location: string;
+  rating: number;
 }

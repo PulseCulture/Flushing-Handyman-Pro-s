@@ -5,6 +5,7 @@ import { Stats } from './components/Stats';
 import { Services } from './components/Services';
 import { WhyChooseUs } from './components/WhyChooseUs';
 import { Portfolio } from './components/Portfolio';
+import { Testimonials } from './components/Testimonials';
 import { CtaBanner } from './components/CtaBanner';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
@@ -19,6 +20,7 @@ function App() {
         <Services />
         <WhyChooseUs />
         <Portfolio />
+        <Testimonials />
         <CtaBanner />
         <Contact />
       </main>

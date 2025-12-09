@@ -9,11 +9,11 @@ export const Hero: React.FC = () => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://picsum.photos/id/1083/1920/1080" 
-          alt="Handyman working in a home" 
+          src="https://images.unsplash.com/photo-1604014237800-1c9102c219da?q=80&w=2940&auto=format&fit=crop" 
+          alt="Professional handyman with tool belt installing fixture in a luxury home" 
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-black/50 sm:bg-black/40"></div>
+        <div className="absolute inset-0 bg-black/60 sm:bg-black/50"></div>
       </div>
 
       {/* Content */}
