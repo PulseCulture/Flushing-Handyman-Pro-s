@@ -3,14 +3,18 @@ import { Button } from './Button';
 import { COMPANY_PHONE } from '../constants';
 import { FadeIn } from './FadeIn';
 
-export const Hero: React.FC = () => {
+interface HeroProps {
+  onBookNow: () => void;
+}
+
+export const Hero: React.FC<HeroProps> = ({ onBookNow }) => {
   return (
     <section id="home" className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://images.unsplash.com/photo-1604014237800-1c9102c219da?q=80&w=2940&auto=format&fit=crop" 
-          alt="Professional handyman with tool belt installing fixture in a luxury home" 
+          src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?q=80&w=2000&auto=format&fit=crop" 
+          alt="Professional white male handyman in 30s or 40s working on home improvement" 
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/60 sm:bg-black/50"></div>
@@ -31,19 +35,30 @@ export const Hero: React.FC = () => {
         </FadeIn>
         
         <FadeIn delay={400} duration={800} direction="up">
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <Button 
+              variant="accent" 
+              size="lg"
+              className="w-full sm:w-auto min-w-[160px] shadow-[0_0_20px_rgba(40,167,69,0.4)]"
+              onClick={onBookNow}
+            >
+              BOOK ONLINE
+            </Button>
+
+            <a href={`tel:${COMPANY_PHONE.replace(/\D/g,'')}`} className="w-full sm:w-auto">
+              <Button variant="primary" size="lg" className="w-full min-w-[160px]">
+                CALL NOW
+              </Button>
+            </a>
+            
             <Button 
               variant="outline" 
               size="lg"
+              className="w-full sm:w-auto min-w-[160px]"
               onClick={() => document.getElementById('services')?.scrollIntoView()}
             >
-              VIEW OUR SERVICES
+              VIEW SERVICES
             </Button>
-            <a href={`tel:${COMPANY_PHONE.replace(/\D/g,'')}`}>
-              <Button variant="primary" size="lg" className="w-full sm:w-auto">
-                CALL NOW: {COMPANY_PHONE}
-              </Button>
-            </a>
           </div>
         </FadeIn>
       </div>
